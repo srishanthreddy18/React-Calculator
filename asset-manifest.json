@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/React-Calculator/static/css/main.5d422874.css",
+    "main.js": "/React-Calculator/static/js/main.e8e1e940.js",
+    "static/js/453.dbabe145.chunk.js": "/React-Calculator/static/js/453.dbabe145.chunk.js",
+    "index.html": "/React-Calculator/index.html",
+    "main.5d422874.css.map": "/React-Calculator/static/css/main.5d422874.css.map",
+    "main.e8e1e940.js.map": "/React-Calculator/static/js/main.e8e1e940.js.map",
+    "453.dbabe145.chunk.js.map": "/React-Calculator/static/js/453.dbabe145.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.5d422874.css",
+    "static/js/main.e8e1e940.js"
+  ]
+}
